@@ -34,7 +34,7 @@ public class OperatorSolve {
         // 힌트: 4로 나누어 떨어진다 -> 'year % 4 == 0'
         // 힌트: 100로 나누어 떨어지지 않는다 -> 'year % 100 != 0'
         // AND 연산자 '&&', OR 연산자 '||'를 복합적으로 사용하세요.
-        boolean isLeapYear = (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0); // 이 부분을 수정하세요.
+        boolean isLeapYear = year % 4 == 0 && year % 100 != 0 || year % 400 == 0; // 이 부분을 수정하세요.
         System.out.println(year + "년은 윤년인가요? " + isLeapYear); // 2028년은 윤년인가요? true
     }
 }
