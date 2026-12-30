@@ -19,6 +19,13 @@ public class SwitchSolve {
                 break;
         }
 
+        // Switch Expression으로 구현한다
+        result += switch (role) {
+            case "ADMIN" -> "관리자 권한, ";
+            case "USSER" -> "일반 사용자, ";
+            default -> "권한이 없습니다, ";
+        };
+
         // SUN, SAT일 경우 "주말" 출력한다
         // MON, TUE, WED, THR, FRI는 "평일" 출력한다
         // 나머지는 "알 수 없다"를 출력한다
@@ -46,9 +53,16 @@ public class SwitchSolve {
                 result += "평일, ";
                 break;
             default:
-                result += "알수 없다, ";
+                result += "알 수 없다, ";
                 break;
         }
+
+        // switch expression
+        result += switch (day) {
+            case "SUN", "SAT" -> "주말, ";
+            case "MON", "TUE", "WED", "THR", "FRI" -> "평일, ";
+            default -> "알 수 없다, ";
+        };
 
         // 1이면 "하나"
         // 2이면 "둘"
@@ -65,6 +79,13 @@ public class SwitchSolve {
                 result += "기타";
                 break;
         }
+
+        // switch expression
+        result = switch (number) {
+            case 1 -> "하나";
+            case 2 -> "둘";
+            default -> "기타";
+        };
 
         System.out.println(result);
     }
