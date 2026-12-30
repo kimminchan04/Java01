@@ -24,6 +24,10 @@ public class CafeOrderSolve {
             }
             System.out.print("수량 입력: ");
             num = scanner.nextInt();
+            if (num < 1) {
+                System.out.println("수량은 1개 이상 입력해 주세요.");
+                continue;
+            }
             sum += switch (menu) {
                 case 1 -> 3000 * num;
                 case 2 -> 3500 * num;
